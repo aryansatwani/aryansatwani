@@ -57,8 +57,17 @@ B.E. Computer Science, BITS Pilani Dubai (CGPA 9.01, Distinction). Pronouns: he/
 
 ### 📊 GitHub, as data
 
-![Aryan's GitHub stats](https://github-readme-stats.vercel.app/api?username=aryansatwani&show_icons=true&theme=dark&hide_border=true&count_private=true)
-![Top languages](https://github-readme-stats.vercel.app/api/top-langs/?username=aryansatwani&theme=dark&hide_border=true&layout=compact)
+<p align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=aryansatwani&theme=github_dark" alt="Contributions over time" width="100%" />
+</p>
+<p align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=aryansatwani&theme=github_dark" alt="GitHub stats" height="165" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=aryansatwani&theme=github_dark" alt="Repos per language" height="165" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=aryansatwani&theme=github_dark&utcOffset=4" alt="When I commit (Dubai time)" height="165" />
+</p>
+<p align="center">
+  <img src="https://streak-stats.demolab.com/?user=aryansatwani&theme=github-dark-blue&hide_border=true" alt="Contribution streak" />
+</p>
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-aryansatwani.github.io-0A66C2?style=flat-square)](https://aryansatwani.github.io)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Aryan%20Satwani-0077B5?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/aryan-satwani-43a46a211/)
