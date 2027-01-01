@@ -35,8 +35,8 @@ B.E. Computer Science, BITS Pilani Dubai (CGPA 9.01, Distinction). Pronouns: he/
 
 | project | what it does | stack |
 |---|---|---|
-| [**XPERT**](https://github.com/aryansatwani/xpert) | Fantasy sports engine for FPL, UCL Fantasy and F1 Fantasy: xG-based expected points, a MILP transfer optimiser and a chip simulator | Python · Flask · HiGHS · Pandas · Docker |
-| [**Border Rush**](https://github.com/aryansatwani/border-rush) | Geography racing game: race an AI rival across 144 real border crossings, claim countries with cultural questions | TypeScript · d3-geo · Leaflet · Netlify |
+| [**XPERT**](https://github.com/aryansatwani/xpert-frontend) | Fantasy sports engine for FPL, UCL Fantasy and F1 Fantasy: xG-based expected points, a MILP transfer optimiser and a chip simulator | Python · Flask · HiGHS · Pandas · Docker |
+| [**Border Rush**](https://github.com/aryansatwani/border-rush-frontend) | Geography racing game: race an AI rival across 144 real border crossings, claim countries with cultural questions | TypeScript · d3-geo · Leaflet · Netlify |
 | [**Cricket Predictions**](https://github.com/aryansatwani/Cricket-Predictions) | Live cricket match and run prediction, presented at IEEE IS'24 | Python · Jupyter |
 | [**Sales Insights**](https://github.com/aryansatwani/Sales-Insights-Data-Analysis) | Sales data analysis with a Power BI dashboard on a MySQL database | Power BI · MySQL |
 | [**Football Analytics**](https://github.com/aryansatwani/Football-Analytics) | Football data analysis | Python · Jupyter |
